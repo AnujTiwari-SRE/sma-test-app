@@ -1,0 +1,1 @@
+{"test_cmd": "python3 -c \"import app; assert app.model\""}
