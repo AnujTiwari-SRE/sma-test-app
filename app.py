@@ -1,1 +1,1 @@
-model = "gpt-4o-2024-08-06"
+model = "gpt-6-luna"
